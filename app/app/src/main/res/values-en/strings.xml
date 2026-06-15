@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Disaster Classifier</string>
+    <string name="notification_listener_name">Disaster Message Listener</string>
+
+    <string name="server_url_label">Server URL</string>
+    <string name="save">Save</string>
+    <string name="test_connection">Test Connection</string>
+    <string name="url_saved">Server URL saved</string>
+    <string name="connection_ok">Connection successful</string>
+    <string name="connection_fail">Connection failed: %s</string>
+
+    <string name="notification_access">Notification Access</string>
+    <string name="open_notification_settings">Open Notification Settings</string>
+    <string name="permission_granted">✔ Notification access granted</string>
+    <string name="permission_not_granted">✖ Notification access not granted</string>
+
+    <string name="test_classification">Test Classification</string>
+    <string name="test_select_message">Select Test Message</string>
+    <string name="classify_fail">Classification failed. Check server connection.</string>
+
+    <string name="history_title">Classification History</string>
+    <string name="clear">Clear</string>
+    <string name="history_empty">No classification history</string>
+
+    <string name="original_message">Original Message</string>
+    <string name="wiki_links">Related Info</string>
+    <string name="confirm">OK</string>
+    <string name="ood_warning">⚠ New type detected (detailed review needed)</string>
+
+    <string name="priority_urgent">🚨 Urgent</string>
+    <string name="priority_caution">⚠ Caution</string>
+    <string name="priority_normal">ℹ Normal</string>
+    <string name="confidence_format">Confidence: %d%%</string>
+
+    <string name="stage_model">AI Model</string>
+    <string name="stage_llm">LLM Analysis (%s)</string>
+    <string name="stage_ondevice">On-Device</string>
+
+    <string name="channel_urgent">Urgent Disaster Alert</string>
+    <string name="channel_caution">Caution Disaster Alert</string>
+    <string name="channel_normal">Normal Disaster Alert</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="lang_label">Language</string>
+</resources>

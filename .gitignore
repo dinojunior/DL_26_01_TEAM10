@@ -1,0 +1,12 @@
+﻿# Android
+app/build/
+app/app/build/
+app/.gradle/
+app/.idea/
+app/local.properties
+*.iml
+
+# Python
+**/__pycache__/
+*.pyc
+.env
